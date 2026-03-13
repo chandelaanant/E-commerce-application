@@ -1,0 +1,12 @@
+{
+  "name": "homepage",
+  "version": "1.0.0",
+  "description": "this application we are making is regarding our fullStack process,our 1ST practical.",
+  "license": "ISC",
+  "author": "Anant Chandela",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
